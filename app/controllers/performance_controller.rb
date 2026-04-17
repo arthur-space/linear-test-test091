@@ -4,7 +4,6 @@ class PerformanceController < ApplicationController
 
   def execute
     code = params[:code]
-
     result = nil
     execution_time = nil
 
