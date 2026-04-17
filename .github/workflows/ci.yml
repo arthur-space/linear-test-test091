@@ -28,7 +28,7 @@ jobs:
       DATABASE_URL: postgres://postgres:password@localhost:5432/avrora_test
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
 
       - uses: ruby/setup-ruby@v1
         with:
@@ -59,7 +59,7 @@ jobs:
     needs: build-and-test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
 
       - name: Docker login
         uses: docker/login-action@v2
