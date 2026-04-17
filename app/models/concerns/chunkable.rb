@@ -10,7 +10,6 @@ module Chunkable
 
   def chunk!
     chunks.destroy_all
-
     Langchain::Chunker::RecursiveText.new(
       chunkable_s,
       chunk_size: 1536,
